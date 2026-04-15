@@ -1,0 +1,13 @@
+2026-04-15 06:40:08,827 [INFO] === Job started ===
+2026-04-15 06:40:08,828 [INFO] Loading config from: config.yaml
+2026-04-15 06:40:08,829 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-04-15 06:40:08,829 [INFO] NumPy random seed set to 42
+2026-04-15 06:40:08,829 [INFO] Loading dataset from: data.csv
+2026-04-15 06:40:08,867 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-04-15 06:40:08,867 [INFO] Computing rolling mean with window=5
+2026-04-15 06:40:08,871 [INFO] Rows with valid rolling mean: 9996 (excluded first 4 rows)
+2026-04-15 06:40:08,872 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-04-15 06:40:08,872 [INFO] Signal computed — rows_processed=9996, signal_rate=0.4991
+2026-04-15 06:40:08,873 [INFO] Metrics written to: metrics.json
+2026-04-15 06:40:08,873 [INFO] Final metrics: {"version": "v1", "rows_processed": 9996, "metric": "signal_rate", "value": 0.4991, "latency_ms": 44, "seed": 42, "status": "success"}
+2026-04-15 06:40:08,873 [INFO] === Job finished successfully — latency=44ms ===
